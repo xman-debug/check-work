@@ -1,5 +1,7 @@
 # check-work
 
+> An automated checker for single-file HTML and code: rendering, interaction, accessibility, and storage checks in one command. AI-assisted development.
+
 単一 HTML ファイルを静的検査し、ローカルの Chromium で表示と JavaScript の動作を確認する CLI です。対象ファイルは読み取り専用で扱い、ブラウザー検査では外部への通信を遮断します。HTML 以外に Python / JSON / SVG / JS / CSS / TypeScript / シェルスクリプト / GLB / EPUB の形式別検査も行います（対応する外部ツールがある場合）。
 
 > **AI-assisted development / AI支援で開発**: 本プロジェクトは AI の支援を受けて開発されました。生成されたコードと文書はテストで検証していますが、利用前に内容を確認してください。
